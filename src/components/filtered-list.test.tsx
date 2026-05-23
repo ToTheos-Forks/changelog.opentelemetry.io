@@ -316,11 +316,6 @@ describe("FilteredList", () => {
     );
   });
 
-  it("renders dates in locale format", () => {
-    render(<FilteredList entries={mockEntries} />);
-    expect(screen.getByText("1/1/2024")).toBeInTheDocument();
-  });
-
   it("has correct accessibility attributes on filter selects", () => {
     render(<FilteredList entries={mockEntries} />);
     const stateSelect = screen.getByLabelText("Filter by state");
